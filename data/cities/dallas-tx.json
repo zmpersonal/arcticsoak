@@ -6,7 +6,7 @@
   "lon": -96.797,
   "score": 59.9,
   "rate": 0.1591,
-  "rate_period": "2026-08",
+  "rate_period": "2026-09",
   "electricity_source": "U.S. EIA residential average retail price",
   "rate_geography": "State residential average",
   "climate_source": "NOAA 1991\u20132020 U.S. Climate Normals",
@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00013960",
   "noaa_station_name": "DALLAS LOVE FLD, TX US",
-  "recent_30d_avg_f": 67.5,
+  "recent_30d_avg_f": 64.1,
   "recent_station_id": "USW00013960",
   "recent_station_name": "DALLAS FAA AIRPORT, TX US",
-  "recent_period_start": "2026-10-22",
-  "recent_period_end": "2026-11-21",
+  "recent_period_start": "2026-10-30",
+  "recent_period_end": "2026-11-29",
   "scenarios": {
     "efficient": {
       "annual_kwh": 627.1,
@@ -555,6 +555,6 @@
       "cost": 11.41
     }
   ],
-  "cost_rank": 50,
+  "cost_rank": 51,
   "score_rank": 71
 }

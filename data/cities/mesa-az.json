@@ -4,9 +4,9 @@
   "slug": "mesa-az",
   "lat": 33.4152,
   "lon": -111.8315,
-  "score": 52.9,
-  "rate": 0.1505,
-  "rate_period": "2026-08",
+  "score": 53.0,
+  "rate": 0.1492,
+  "rate_period": "2026-09",
   "electricity_source": "U.S. EIA residential average retail price",
   "rate_geography": "State residential average",
   "climate_source": "NOAA 1991\u20132020 U.S. Climate Normals",
@@ -75,18 +75,18 @@
   ],
   "noaa_station_id": "USC00028499",
   "noaa_station_name": "TEMPE ASU, AZ US",
-  "recent_30d_avg_f": 71.1,
+  "recent_30d_avg_f": 68.0,
   "recent_station_id": "USW00023183",
   "recent_station_name": "PHOENIX AIRPORT, AZ US",
-  "recent_period_start": "2026-10-22",
-  "recent_period_end": "2026-11-21",
+  "recent_period_start": "2026-10-30",
+  "recent_period_end": "2026-11-29",
   "scenarios": {
     "efficient": {
       "annual_kwh": 683.1,
-      "annual_cost": 102.81,
-      "monthly_average_cost": 8.57,
+      "annual_cost": 101.92,
+      "monthly_average_cost": 8.49,
       "peak_month": "July",
-      "peak_month_cost": 11.92,
+      "peak_month_cost": 11.82,
       "cooling_degree_hours": 198552,
       "months": [
         {
@@ -96,7 +96,7 @@
           "normal_high_f": 70.6,
           "positive_delta_f": 7.6,
           "kwh": 42.0,
-          "cost": 6.32
+          "cost": 6.27
         },
         {
           "month": "February",
@@ -105,7 +105,7 @@
           "normal_high_f": 73.7,
           "positive_delta_f": 9.4,
           "kwh": 39.3,
-          "cost": 5.92
+          "cost": 5.87
         },
         {
           "month": "March",
@@ -114,7 +114,7 @@
           "normal_high_f": 80.4,
           "positive_delta_f": 13.8,
           "kwh": 47.6,
-          "cost": 7.17
+          "cost": 7.11
         },
         {
           "month": "April",
@@ -123,7 +123,7 @@
           "normal_high_f": 86.9,
           "positive_delta_f": 18.9,
           "kwh": 51.2,
-          "cost": 7.71
+          "cost": 7.64
         },
         {
           "month": "May",
@@ -132,7 +132,7 @@
           "normal_high_f": 95.0,
           "positive_delta_f": 27.0,
           "kwh": 62.0,
-          "cost": 9.33
+          "cost": 9.25
         },
         {
           "month": "June",
@@ -141,7 +141,7 @@
           "normal_high_f": 103.7,
           "positive_delta_f": 35.3,
           "kwh": 70.3,
-          "cost": 10.58
+          "cost": 10.49
         },
         {
           "month": "July",
@@ -150,7 +150,7 @@
           "normal_high_f": 105.9,
           "positive_delta_f": 40.8,
           "kwh": 79.2,
-          "cost": 11.92
+          "cost": 11.82
         },
         {
           "month": "August",
@@ -159,7 +159,7 @@
           "normal_high_f": 104.8,
           "positive_delta_f": 39.9,
           "kwh": 77.9,
-          "cost": 11.72
+          "cost": 11.62
         },
         {
           "month": "September",
@@ -168,7 +168,7 @@
           "normal_high_f": 100.8,
           "positive_delta_f": 34.8,
           "kwh": 68.9,
-          "cost": 10.37
+          "cost": 10.29
         },
         {
           "month": "October",
@@ -177,7 +177,7 @@
           "normal_high_f": 91.0,
           "positive_delta_f": 23.7,
           "kwh": 58.0,
-          "cost": 8.72
+          "cost": 8.65
         },
         {
           "month": "November",
@@ -186,7 +186,7 @@
           "normal_high_f": 79.0,
           "positive_delta_f": 12.8,
           "kwh": 45.2,
-          "cost": 6.8
+          "cost": 6.75
         },
         {
           "month": "December",
@@ -195,16 +195,16 @@
           "normal_high_f": 69.3,
           "positive_delta_f": 6.9,
           "kwh": 41.4,
-          "cost": 6.24
+          "cost": 6.18
         }
       ]
     },
     "reference": {
       "annual_kwh": 1364.5,
-      "annual_cost": 205.36,
-      "monthly_average_cost": 17.11,
+      "annual_cost": 203.59,
+      "monthly_average_cost": 16.97,
       "peak_month": "July",
-      "peak_month_cost": 24.71,
+      "peak_month_cost": 24.5,
       "cooling_degree_hours": 198552,
       "months": [
         {
@@ -214,7 +214,7 @@
           "normal_high_f": 70.6,
           "positive_delta_f": 7.6,
           "kwh": 80.2,
-          "cost": 12.07
+          "cost": 11.96
         },
         {
           "month": "February",
@@ -223,7 +223,7 @@
           "normal_high_f": 73.7,
           "positive_delta_f": 9.4,
           "kwh": 75.3,
-          "cost": 11.34
+          "cost": 11.24
         },
         {
           "month": "March",
@@ -232,7 +232,7 @@
           "normal_high_f": 80.4,
           "positive_delta_f": 13.8,
           "kwh": 92.3,
-          "cost": 13.9
+          "cost": 13.78
         },
         {
           "month": "April",
@@ -241,7 +241,7 @@
           "normal_high_f": 86.9,
           "positive_delta_f": 18.9,
           "kwh": 100.7,
-          "cost": 15.15
+          "cost": 15.02
         },
         {
           "month": "May",
@@ -250,7 +250,7 @@
           "normal_high_f": 95.0,
           "positive_delta_f": 27.0,
           "kwh": 124.4,
-          "cost": 18.71
+          "cost": 18.55
         },
         {
           "month": "June",
@@ -259,7 +259,7 @@
           "normal_high_f": 103.7,
           "positive_delta_f": 35.3,
           "kwh": 144.3,
-          "cost": 21.71
+          "cost": 21.52
         },
         {
           "month": "July",
@@ -268,7 +268,7 @@
           "normal_high_f": 105.9,
           "positive_delta_f": 40.8,
           "kwh": 164.2,
-          "cost": 24.71
+          "cost": 24.5
         },
         {
           "month": "August",
@@ -277,7 +277,7 @@
           "normal_high_f": 104.8,
           "positive_delta_f": 39.9,
           "kwh": 160.9,
-          "cost": 24.22
+          "cost": 24.01
         },
         {
           "month": "September",
@@ -286,7 +286,7 @@
           "normal_high_f": 100.8,
           "positive_delta_f": 34.8,
           "kwh": 140.8,
-          "cost": 21.19
+          "cost": 21.0
         },
         {
           "month": "October",
@@ -295,7 +295,7 @@
           "normal_high_f": 91.0,
           "positive_delta_f": 23.7,
           "kwh": 115.2,
-          "cost": 17.34
+          "cost": 17.19
         },
         {
           "month": "November",
@@ -304,7 +304,7 @@
           "normal_high_f": 79.0,
           "positive_delta_f": 12.8,
           "kwh": 87.4,
-          "cost": 13.15
+          "cost": 13.04
         },
         {
           "month": "December",
@@ -313,16 +313,16 @@
           "normal_high_f": 69.3,
           "positive_delta_f": 6.9,
           "kwh": 79.0,
-          "cost": 11.88
+          "cost": 11.78
         }
       ]
     },
     "high_load": {
       "annual_kwh": 2569.2,
-      "annual_cost": 386.67,
-      "monthly_average_cost": 32.22,
+      "annual_cost": 383.33,
+      "monthly_average_cost": 31.94,
       "peak_month": "July",
-      "peak_month_cost": 50.35,
+      "peak_month_cost": 49.92,
       "cooling_degree_hours": 198552,
       "months": [
         {
@@ -332,7 +332,7 @@
           "normal_high_f": 70.6,
           "positive_delta_f": 7.6,
           "kwh": 134.8,
-          "cost": 20.28
+          "cost": 20.11
         },
         {
           "month": "February",
@@ -341,7 +341,7 @@
           "normal_high_f": 73.7,
           "positive_delta_f": 9.4,
           "kwh": 128.1,
-          "cost": 19.28
+          "cost": 19.11
         },
         {
           "month": "March",
@@ -350,7 +350,7 @@
           "normal_high_f": 80.4,
           "positive_delta_f": 13.8,
           "kwh": 161.8,
-          "cost": 24.35
+          "cost": 24.14
         },
         {
           "month": "April",
@@ -359,7 +359,7 @@
           "normal_high_f": 86.9,
           "positive_delta_f": 18.9,
           "kwh": 182.5,
-          "cost": 27.46
+          "cost": 27.23
         },
         {
           "month": "May",
@@ -368,7 +368,7 @@
           "normal_high_f": 95.0,
           "positive_delta_f": 27.0,
           "kwh": 236.5,
-          "cost": 35.59
+          "cost": 35.28
         },
         {
           "month": "June",
@@ -377,7 +377,7 @@
           "normal_high_f": 103.7,
           "positive_delta_f": 35.3,
           "kwh": 288.0,
-          "cost": 43.34
+          "cost": 42.97
         },
         {
           "month": "July",
@@ -386,7 +386,7 @@
           "normal_high_f": 105.9,
           "positive_delta_f": 40.8,
           "kwh": 334.6,
-          "cost": 50.35
+          "cost": 49.92
         },
         {
           "month": "August",
@@ -395,7 +395,7 @@
           "normal_high_f": 104.8,
           "positive_delta_f": 39.9,
           "kwh": 326.0,
-          "cost": 49.06
+          "cost": 48.64
         },
         {
           "month": "September",
@@ -404,7 +404,7 @@
           "normal_high_f": 100.8,
           "positive_delta_f": 34.8,
           "kwh": 278.2,
-          "cost": 41.87
+          "cost": 41.51
         },
         {
           "month": "October",
@@ -413,7 +413,7 @@
           "normal_high_f": 91.0,
           "positive_delta_f": 23.7,
           "kwh": 214.5,
-          "cost": 32.29
+          "cost": 32.01
         },
         {
           "month": "November",
@@ -422,7 +422,7 @@
           "normal_high_f": 79.0,
           "positive_delta_f": 12.8,
           "kwh": 152.2,
-          "cost": 22.9
+          "cost": 22.7
         },
         {
           "month": "December",
@@ -431,19 +431,19 @@
           "normal_high_f": 69.3,
           "positive_delta_f": 6.9,
           "kwh": 132.1,
-          "cost": 19.89
+          "cost": 19.71
         }
       ]
     }
   },
   "target_costs": {
-    "55": 189.97,
-    "50": 205.36,
-    "45": 221.8,
-    "39": 242.72
+    "55": 188.32,
+    "50": 203.59,
+    "45": 219.89,
+    "39": 240.62
   },
   "annual_kwh": 1364.5,
-  "annual_cost": 205.36,
+  "annual_cost": 203.59,
   "peak_month": "July",
   "months": [
     {
@@ -453,7 +453,7 @@
       "normal_high_f": 70.6,
       "positive_delta_f": 7.6,
       "kwh": 80.2,
-      "cost": 12.07
+      "cost": 11.96
     },
     {
       "month": "February",
@@ -462,7 +462,7 @@
       "normal_high_f": 73.7,
       "positive_delta_f": 9.4,
       "kwh": 75.3,
-      "cost": 11.34
+      "cost": 11.24
     },
     {
       "month": "March",
@@ -471,7 +471,7 @@
       "normal_high_f": 80.4,
       "positive_delta_f": 13.8,
       "kwh": 92.3,
-      "cost": 13.9
+      "cost": 13.78
     },
     {
       "month": "April",
@@ -480,7 +480,7 @@
       "normal_high_f": 86.9,
       "positive_delta_f": 18.9,
       "kwh": 100.7,
-      "cost": 15.15
+      "cost": 15.02
     },
     {
       "month": "May",
@@ -489,7 +489,7 @@
       "normal_high_f": 95.0,
       "positive_delta_f": 27.0,
       "kwh": 124.4,
-      "cost": 18.71
+      "cost": 18.55
     },
     {
       "month": "June",
@@ -498,7 +498,7 @@
       "normal_high_f": 103.7,
       "positive_delta_f": 35.3,
       "kwh": 144.3,
-      "cost": 21.71
+      "cost": 21.52
     },
     {
       "month": "July",
@@ -507,7 +507,7 @@
       "normal_high_f": 105.9,
       "positive_delta_f": 40.8,
       "kwh": 164.2,
-      "cost": 24.71
+      "cost": 24.5
     },
     {
       "month": "August",
@@ -516,7 +516,7 @@
       "normal_high_f": 104.8,
       "positive_delta_f": 39.9,
       "kwh": 160.9,
-      "cost": 24.22
+      "cost": 24.01
     },
     {
       "month": "September",
@@ -525,7 +525,7 @@
       "normal_high_f": 100.8,
       "positive_delta_f": 34.8,
       "kwh": 140.8,
-      "cost": 21.19
+      "cost": 21.0
     },
     {
       "month": "October",
@@ -534,7 +534,7 @@
       "normal_high_f": 91.0,
       "positive_delta_f": 23.7,
       "kwh": 115.2,
-      "cost": 17.34
+      "cost": 17.19
     },
     {
       "month": "November",
@@ -543,7 +543,7 @@
       "normal_high_f": 79.0,
       "positive_delta_f": 12.8,
       "kwh": 87.4,
-      "cost": 13.15
+      "cost": 13.04
     },
     {
       "month": "December",
@@ -552,7 +552,7 @@
       "normal_high_f": 69.3,
       "positive_delta_f": 6.9,
       "kwh": 79.0,
-      "cost": 11.88
+      "cost": 11.78
     }
   ],
   "cost_rank": 57,

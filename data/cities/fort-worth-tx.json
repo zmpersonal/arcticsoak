@@ -6,7 +6,7 @@
   "lon": -97.3308,
   "score": 60.7,
   "rate": 0.1591,
-  "rate_period": "2026-08",
+  "rate_period": "2026-09",
   "electricity_source": "U.S. EIA residential average retail price",
   "rate_geography": "State residential average",
   "climate_source": "NOAA 1991\u20132020 U.S. Climate Normals",
@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00093904",
   "noaa_station_name": "FT WORTH MEACHAM FLD NAAF, TX US",
-  "recent_30d_avg_f": 65.9,
+  "recent_30d_avg_f": 62.3,
   "recent_station_id": "USW00013961",
   "recent_station_name": "FORT WORTH MEACHAM FIELD, TX US",
-  "recent_period_start": "2026-10-22",
-  "recent_period_end": "2026-11-21",
+  "recent_period_start": "2026-10-30",
+  "recent_period_end": "2026-11-29",
   "scenarios": {
     "efficient": {
       "annual_kwh": 622.4,
@@ -555,6 +555,6 @@
       "cost": 11.36
     }
   ],
-  "cost_rank": 48,
-  "score_rank": 69
+  "cost_rank": 49,
+  "score_rank": 68
 }

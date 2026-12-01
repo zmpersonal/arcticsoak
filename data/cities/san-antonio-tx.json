@@ -6,7 +6,7 @@
   "lon": -98.4936,
   "score": 58.8,
   "rate": 0.1591,
-  "rate_period": "2026-08",
+  "rate_period": "2026-09",
   "electricity_source": "U.S. EIA residential average retail price",
   "rate_geography": "State residential average",
   "climate_source": "NOAA 1991\u20132020 U.S. Climate Normals",
@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00417947",
   "noaa_station_name": "SAN ANTONIO INCARNATE WORD, TX US",
-  "recent_30d_avg_f": 69.2,
+  "recent_30d_avg_f": 65.1,
   "recent_station_id": "USW00012970",
   "recent_station_name": "SAN ANTONIO STINSON MUNICIPAL AIRPORT, TX US",
-  "recent_period_start": "2026-10-22",
-  "recent_period_end": "2026-11-21",
+  "recent_period_start": "2026-10-30",
+  "recent_period_end": "2026-11-29",
   "scenarios": {
     "efficient": {
       "annual_kwh": 631.3,
@@ -555,6 +555,6 @@
       "cost": 12.06
     }
   ],
-  "cost_rank": 51,
+  "cost_rank": 53,
   "score_rank": 74
 }
