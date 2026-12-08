@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00093037",
   "noaa_station_name": "COLORADO SPRINGS MUNI AP, CO US",
-  "recent_30d_avg_f": 45.4,
-  "recent_station_id": "USW00093037",
-  "recent_station_name": "COLORADO SPRINGS MUNICIPAL AIRPORT, CO US",
-  "recent_period_start": "2026-10-30",
-  "recent_period_end": "2026-11-29",
+  "recent_30d_avg_f": 39.0,
+  "recent_station_id": "USC00051786",
+  "recent_station_name": "CUMBRE VISTA COLORADO SPRINGS 10 NE, CO US",
+  "recent_period_start": "2026-11-06",
+  "recent_period_end": "2026-12-06",
   "scenarios": {
     "efficient": {
       "annual_kwh": 498.2,

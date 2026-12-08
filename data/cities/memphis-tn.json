@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00013893",
   "noaa_station_name": "MEMPHIS INTL AP, TN US",
-  "recent_30d_avg_f": 55.5,
-  "recent_station_id": "USW00053959",
-  "recent_station_name": "WEST MEMPHIS MUNICIPAL AIRPORT, AR US",
-  "recent_period_start": "2026-10-30",
-  "recent_period_end": "2026-11-29",
+  "recent_30d_avg_f": 48.7,
+  "recent_station_id": "USW00023803",
+  "recent_station_name": "HOLLY SPRINGS 4 N, MS US",
+  "recent_period_start": "2026-11-06",
+  "recent_period_end": "2026-12-06",
   "scenarios": {
     "efficient": {
       "annual_kwh": 583.3,

@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00362574",
   "noaa_station_name": "EMSWORTH L/D OHIO RVR, PA US",
-  "recent_30d_avg_f": 49.4,
+  "recent_30d_avg_f": 45.0,
   "recent_station_id": "USW00014762",
   "recent_station_name": "PITTSBURGH ALLEGHENY CO AIRPORT, PA US",
-  "recent_period_start": "2026-10-30",
-  "recent_period_end": "2026-11-29",
+  "recent_period_start": "2026-11-06",
+  "recent_period_end": "2026-12-06",
   "scenarios": {
     "efficient": {
       "annual_kwh": 512.5,

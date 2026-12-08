@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00154955",
   "noaa_station_name": "LOUISVILLE MCALPINE, KY US",
-  "recent_30d_avg_f": 53.4,
+  "recent_30d_avg_f": 48.7,
   "recent_station_id": "USC00154955",
   "recent_station_name": "LOUISVILLE MCALPINE, KY US",
-  "recent_period_start": "2026-10-30",
-  "recent_period_end": "2026-11-29",
+  "recent_period_start": "2026-11-06",
+  "recent_period_end": "2026-12-06",
   "scenarios": {
     "efficient": {
       "annual_kwh": 547.1,

@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00408238",
   "noaa_station_name": "SHELBY BOTTOMS NATURE, TN US",
-  "recent_30d_avg_f": 54.2,
+  "recent_30d_avg_f": 49.4,
   "recent_station_id": "USC00406403",
   "recent_station_name": "NASHVILLE BERRY FIELD, TN US",
-  "recent_period_start": "2026-10-30",
-  "recent_period_end": "2026-11-29",
+  "recent_period_start": "2026-11-06",
+  "recent_period_end": "2026-12-06",
   "scenarios": {
     "efficient": {
       "annual_kwh": 551.9,

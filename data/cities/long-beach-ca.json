@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00023129",
   "noaa_station_name": "LONG BEACH DAUGHERTY FLD, CA US",
-  "recent_30d_avg_f": 66.0,
+  "recent_30d_avg_f": 65.1,
   "recent_station_id": "USW00023129",
   "recent_station_name": "LONG BEACH DAUGHERTY AIRPORT, CA US",
-  "recent_period_start": "2026-10-30",
-  "recent_period_end": "2026-11-29",
+  "recent_period_start": "2026-11-06",
+  "recent_period_end": "2026-12-06",
   "scenarios": {
     "efficient": {
       "annual_kwh": 572.3,
