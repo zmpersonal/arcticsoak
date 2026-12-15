@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00331785",
   "noaa_station_name": "COLUMBUS WCMH, OH US",
-  "recent_30d_avg_f": 44.3,
-  "recent_station_id": "USW00014821",
-  "recent_station_name": "JOHN GLENN INTERNATIONAL AIRPORT, OH US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 41.7,
+  "recent_station_id": "USW00004855",
+  "recent_station_name": "MARION MUNICIPAL AIRPORT, OH US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 515.2,

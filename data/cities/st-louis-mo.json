@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00237452",
   "noaa_station_name": "ST LOUIS SCI CTR, MO US",
-  "recent_30d_avg_f": 44.4,
-  "recent_station_id": "USW00003960",
-  "recent_station_name": "CAHOKIA ST LOUIS DOWNTOWN AIRPORT, IL US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 44.2,
+  "recent_station_id": "USW00013802",
+  "recent_station_name": "BELLEVILLE SIU RESEARCH, IL US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 550.0,

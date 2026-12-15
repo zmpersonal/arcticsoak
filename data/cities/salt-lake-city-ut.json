@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00427606",
   "noaa_station_name": "SALT LAKE TRIAD CTR, UT US",
-  "recent_30d_avg_f": 42.9,
-  "recent_station_id": "USW00024126",
-  "recent_station_name": "OGDEN HINKLEY AIRPORT, UT US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 35.1,
+  "recent_station_id": "USC00425892",
+  "recent_station_name": "MOUNTAIN DELL DAM, UT US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 531.2,

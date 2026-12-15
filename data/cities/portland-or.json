@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00356749",
   "noaa_station_name": "PORTLAND KGW-TV, OR US",
-  "recent_30d_avg_f": 49.4,
-  "recent_station_id": "USW00024229",
-  "recent_station_name": "PORTLAND INTERNATIONAL AIRPORT, OR US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 46.6,
+  "recent_station_id": "USC00356749",
+  "recent_station_name": "PORTLAND KGW TV, OR US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 493.4,

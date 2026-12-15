@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00215586",
   "noaa_station_name": "MOORHEAD, MN US",
-  "recent_30d_avg_f": 36.4,
-  "recent_station_id": "USW00014914",
-  "recent_station_name": "FARGO HECTOR INTERNATIONAL AIRPORT, ND US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 33.4,
+  "recent_station_id": "USC00213104",
+  "recent_station_name": "GEORGETOWN 1 E, MN US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 486.0,

@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00012842",
   "noaa_station_name": "TAMPA INTL AP, FL US",
-  "recent_30d_avg_f": 69.4,
-  "recent_station_id": "USW00012842",
-  "recent_station_name": "TAMPA INTERNATIONAL AIRPORT, FL US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 69.7,
+  "recent_station_id": "USC00088782",
+  "recent_station_name": "TAMPA BAY AREA WEATHER FORECAST OFFICE, FL US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 682.1,

@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00023188",
   "noaa_station_name": "SAN DIEGO LINDBERGH FLD, CA US",
-  "recent_30d_avg_f": 65.0,
-  "recent_station_id": "USW00023188",
-  "recent_station_name": "SAN DIEGO INTERNATIONAL AIRPORT, CA US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 62.4,
+  "recent_station_id": "USW00093112",
+  "recent_station_name": "NORTH ISLAND NAS, CA US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 565.9,

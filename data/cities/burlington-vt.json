@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00014742",
   "noaa_station_name": "BURLINGTON INTL AP, VT US",
-  "recent_30d_avg_f": 41.7,
-  "recent_station_id": "USW00014742",
-  "recent_station_name": "BURLINGTON INTERNATIONAL AIRPORT, VT US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 39.1,
+  "recent_station_id": "USW00064776",
+  "recent_station_name": "PLATTSBURGH INTERNATIONAL AIRPORT, NY US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 493.1,

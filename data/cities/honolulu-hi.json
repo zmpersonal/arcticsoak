@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USC00519397",
   "noaa_station_name": "WAIKIKI 717.2, HI US",
-  "recent_30d_avg_f": 75.5,
+  "recent_30d_avg_f": 75.3,
   "recent_station_id": "USW00022551",
   "recent_station_name": "EWA KALAELOA AIRPORT, HI US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 712.6,

@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00003166",
   "noaa_station_name": "FULLERTON MUNI AP, CA US",
-  "recent_30d_avg_f": 64.3,
-  "recent_station_id": "USW00003166",
-  "recent_station_name": "FULLERTON MUNICIPAL AIRPORT, CA US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_30d_avg_f": 61.6,
+  "recent_station_id": "USW00003122",
+  "recent_station_name": "TORRANCE AIRPORT, CA US",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 587.8,

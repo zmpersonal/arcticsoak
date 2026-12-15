@@ -75,11 +75,11 @@
   ],
   "noaa_station_id": "USW00013740",
   "noaa_station_name": "RICHMOND INTL AP, VA US",
-  "recent_30d_avg_f": 50.4,
+  "recent_30d_avg_f": 49.2,
   "recent_station_id": "USW00093775",
   "recent_station_name": "ASHLAND HANOVER CO MUNICIPAL AIRPORT, VA US",
-  "recent_period_start": "2026-11-06",
-  "recent_period_end": "2026-12-06",
+  "recent_period_start": "2026-11-13",
+  "recent_period_end": "2026-12-13",
   "scenarios": {
     "efficient": {
       "annual_kwh": 547.6,
